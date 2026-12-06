@@ -4,16 +4,16 @@
 
 ## 📊 Umumiy progress
 
-`███████████░░░░░░░░░` **53%**  (95/179 mavzu)
+`███████████░░░░░░░░░` **54%**  (96/179 mavzu)
 
-- ⭐ Jami ball: **155396**
-- 📤 GitHubga yuborilgan topshiriqlar: **1876**
+- ⭐ Jami ball: **156307**
+- 📤 GitHubga yuborilgan topshiriqlar: **1877**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
-**MODUL 8 — Xatolar, Test va Debug** → **logging moduli ⭐ - print o'rniga professional log**
+**MODUL 8 — Xatolar, Test va Debug** → **Debugging - print-debug vs debugger (pdb / IDE)**
 
-➡️ Keyingi mavzu: *Debugging - print-debug vs debugger (pdb / IDE)*
+➡️ Keyingi mavzu: *pytest bilan test ⭐ - zamonaviy test yozish*
 
 <details open>
 <summary>Shu moduldagi mavzular</summary>
@@ -23,8 +23,8 @@
 - ✅ Aniq exception turlari ⭐ - ValueError, KeyError, TypeError
 - ✅ O'z xatongni raise qilish - xato yaratish, qachon kerak
 - ✅ assert - o'z-o'zini tekshirish
-- ✅ logging moduli ⭐ - print o'rniga professional log  ← yetgan joyingiz
-- ⬜ Debugging - print-debug vs debugger (pdb / IDE)
+- ✅ logging moduli ⭐ - print o'rniga professional log
+- ✅ Debugging - print-debug vs debugger (pdb / IDE)  ← yetgan joyingiz
 - ⬜ pytest bilan test ⭐ - zamonaviy test yozish
 - ⬜ TDD tushunchasi - avval test, keyin kod
 - ⬜ Toza kod tavsiyalari 🔁 - xatosiz kod yozish prinsiplari
@@ -43,7 +43,7 @@
 | 5 | 🔸 Comprehensions | `████████░░` 80% | 4/5 |
 | 6 | ✅ Funksiyalar | `██████████` 100% | 12/12 |
 | 7 | ✅ Modullar va Fayllar | `██████████` 100% | 15/15 |
-| 8 | 🔸 Xatolar, Test va Debug | `██████░░░░` 55% | 6/11 |
+| 8 | 🔸 Xatolar, Test va Debug | `██████░░░░` 64% | 7/11 |
 | 9 | ⬜ OOP (Obyektga Yo'naltirilgan Dasturlash) | `░░░░░░░░░░` 0% | 0/18 |
 | 10 | ⬜ Iterator, Generator, Decorator | `░░░░░░░░░░` 0% | 0/10 |
 | 11 | ⬜ Git va Version Control | `░░░░░░░░░░` 0% | 0/6 |
@@ -59,4 +59,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-06 05:17</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-06 17:08</sub>
